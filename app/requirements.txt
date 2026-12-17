@@ -1,0 +1,24 @@
+# Web application
+fastapi==0.115.12
+uvicorn==0.34.2
+streamlit==1.45.1
+requests==2.32.4
+
+# AI model
+transformers==4.46.2
+huggingface-hub==0.34.4
+safetensors==0.5.2
+
+# Spark-TTS
+einops==0.8.1
+einx==0.3.0
+numpy==2.2.3
+omegaconf==2.3.0
+packaging==24.2
+
+# Audio processing
+soundfile==0.12.1
+soxr==0.5.0.post1
+
+# Utilities
+tqdm==4.66.5
